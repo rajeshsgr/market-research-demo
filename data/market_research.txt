@@ -1,0 +1,2 @@
+FICTIONAL TRAINING DATA — internal AI coding assistant research.
+A sample survey of 20 engineering managers indicated interest in secure code review, legacy modernization, and automated test generation. Twelve respondents cited governance and auditability as a purchasing criterion. Eight reported difficulties integrating assistants into existing CI pipelines. The sample is illustrative, not representative of a real market.
